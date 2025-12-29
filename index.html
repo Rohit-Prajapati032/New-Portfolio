@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- ---------------Navbar---------------- -->
+
+    <header class="header">
+        <h1 class="logo">Subhash</h1>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hamburger Icon -->
+        <div class="menu-icon" id="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+
+
+
+
+
+    <!------------------ Home Section------------------ -->
+
+
+   <section id="home" class="home">
+  <div class="home-container">
+
+    <div class="first-column">
+      <div class="home-text">
+
+        <p class="hello">Hello It's Me</p>
+        <h1 class="name">Subhash <span>Prajapati</span></h1>
+        <h1 class="typer">And I'm a <span id="typer"></span></h1>
+
+        <p class="info-personal">
+          I am a passionate Frontend Web Developer with a strong foundation in both frontend and backend technologies.
+          I specialize in building responsive and modern web interfaces using HTML, CSS, and JavaScript, and I have
+          hands-on experience with popular frameworks like React and Node.js.
+        </p>
+
+        <!-- 🔗 Social Media Icons -->
+        <div class="social-icons">
+          <a href="https://github.com/Rohit-Prajapati032" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/subhash-prajapati032/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.youtube.com/@SUBHCODEING" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="mailto:subhashprajapati1199@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <button class="hire-btn" onclick="scrollToContact()">Hire Me</button>
+
+      </div>
+    </div>
+
+    <div class="second-column">
+      <div class="home-image">
+        <img src="images/subhash photo.jpg" alt="Subhash Photo">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+    <!-------------- About------------- -->
+
+    <section class="about" id="about">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/subhash photo.jpg" alt="About Image">
+        </div>
+
+        <div class="about-content">
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <h3>Full-stack Developer & Student</h3>
+
+            <p>
+                Hello! I’m <strong>Subhash Prajapati</strong>, a passionate web developer
+                and BCA last Year student. I love creating modern, responsive and user-friendly
+                websites using Fullstack Technologies.
+            </p>
+
+            <p>
+                Currently, I am focusing on improving my frontend skills and building
+                real-world projects to grow as a full-stack developer.
+            </p>
+
+            <div class="about-info">
+                <div><span>Name:</span> Subhash Prajapati</div>
+                <div><span>Degree:</span> BCA</div>
+                <div><span>Skills:</span> HTML, CSS, JS, React.js, <span id="more-stack"  onclick="scrollToSKill()">More..</span></div>
+                <div><span>Freelance:</span> Available</div>
+            </div>
+
+            <button class="hire-btn" onclick="scrollToContact()">Hire Me</button>
+            <button class="hire-btn resume-btn" onclick="scrollToContact()">Resume Download</button>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <!--------------------------- Skills-------------------------------- -->
+
+
+<section id="skills">
+  <div class="skills-container">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-cards">
+
+      <!-- Skill Card 1 -->
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 98%;"></div>
+        </div>
+      </div>
+
+      <!-- Skill Card 2 -->
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 95%;"></div>
+        </div>
+      </div>
+
+      <!-- Skill Card 3 -->
+      <div class="skill-card">
+        <h3>Bootstrap 5</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 80%;"></div>
+        </div>
+      </div>
+
+        <!-- Skill Card 4 -->
+      <div class="skill-card">
+        <h3>Tailwind CSS</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+        <!-- Skill Card 5 -->
+      <div class="skill-card">
+        <h3>Material UI</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 70%;"></div>
+        </div>
+      </div>
+
+        <!-- Skill Card 6 -->
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%;"></div>
+        </div>
+      </div>
+
+      <!-- Skill Card 7 -->
+      <div class="skill-card">
+        <h3>React</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <!-- Skill Card 8 -->
+      <div class="skill-card">
+        <h3>Jod</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+       <!-- Skill Card 9 -->
+      <div class="skill-card">
+        <h3>Zustand</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+       <!-- Skill Card 10 -->
+      <div class="skill-card">
+        <h3>Git & Github</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+       <!-- Skill Card 11 -->
+      <div class="skill-card">
+        <h3>TypeScript</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+       <!-- Skill Card 12 -->
+      <div class="skill-card">
+        <h3>Node.js</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+
+       <!-- Skill Card 13 -->
+      <div class="skill-card">
+        <h3>Express.js</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+
+       <!-- Skill Card 14 -->
+      <div class="skill-card">
+        <h3>MongoDB</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+       <!-- Skill Card 15 -->
+      <div class="skill-card">
+        <h3>Next.js</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+
+
+       <!-- Skill Card 16 -->
+      <div class="skill-card">
+        <h3>Ejs Template</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <!-- Skill Card 17 -->
+      <div class="skill-card">
+        <h3 class="hire-btn resume-btn">Coming Soon </h3>
+        
+        <!-- <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div> -->
+      </div>
+
+
+
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- ----------------Projects--------------------- -->
+
+
+
+<section id="projects">
+  <div class="projects-container">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.cyYi5jbMN5Y_DfQMoL8SkQHaEr?pid=Api&P=0&h=180" alt="Coffee Delight">
+        <div class="project-info">
+          <h3>Coffee Delight</h3>
+          <p>Responsive coffee shop website with modern UI and interactive sections.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/Coffee-Delight/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/subhashprajapati1199/Coffee-Delight/blob/main/index.html" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <img src="https://plus.unsplash.com/premium_photo-1681487870238-4a2dfddc6bcb?w=600" alt="Todo List">
+        <div class="project-info">
+          <h3>Todo List</h3>
+          <p>Task management app to add, delete, and track daily tasks.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/todoList/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/subhashprajapati1199/todoList/blob/main/index.html" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <img src="https://s.tmimgcdn.com/scr/800x500/255800/restfood-restaurant-one-page-html5-website-template_255812-original.png" alt="Restaurant Website">
+        <div class="project-info">
+          <h3>Restaurant Website</h3>
+          <p>Modern restaurant website showcasing menu, services, and food sections.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/Restaurant-Website/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/subhashprajapati1199/Restaurant-Website/blob/main/index.html" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrjbCJACzGX_GdZxgZWTk5KNGF0Cf1X1y7Xw&s" alt="E-Commerce">
+        <div class="project-info">
+          <h3>E-Commerce</h3>
+          <p>Responsive e-commerce UI with product listings and modern layout.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://subhashprajapati1199.github.io/E-Commerce/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/subhashprajapati1199/E-Commerce/blob/main/index.html" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card">
+        <img src="https://play-lh.googleusercontent.com/GdXjVGXQ90eVNpb1VoXWGT3pff2M9oe3yDdYGIsde7W9h3s2S6FDLfo1uO-gljBZ1QXO" alt="Weather App">
+        <div class="project-info">
+          <h3>Weather App</h3>
+          <p>Real-time weather application with location-based data.</p>
+          <span class="tech">HTML • CSS • JavaScript • API</span>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Weather-App/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Weather-App" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.BTLUoMJKQVMkKPjdNTRxyAHaHa?pid=Api&P=0&h=180" alt="Video Gallery">
+        <div class="project-info">
+          <h3>Video Gallery</h3>
+          <p>Video gallery website with modern card-based UI.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Video-Gallery/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Video-Gallery" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 7 -->
+      <div class="project-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.UobktAL294bn6jvfVYCa9QHaEK?pid=Api&P=0&h=180" alt="Currency Converter">
+        <div class="project-info">
+          <h3>Currency Converter</h3>
+          <p>Currency converter app with real-time exchange rates.</p>
+          <span class="tech">HTML • CSS • JavaScript • API</span>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Currancy-Converter/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Currancy-Converter" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 8 -->
+      <div class="project-card">
+        <img src="https://85ideas.com/wp-content/uploads/2018/10/newspaper-free-template-1024x807.jpg" alt="News Portal">
+        <div class="project-info">
+          <h3>News Portal</h3>
+          <p>Modern news website displaying latest headlines.</p>
+          <span class="tech">HTML • CSS • JavaScript • API</span>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/Modern-News/" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/Rohit-Prajapati032/Modern-News" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 9 -->
+      <div class="project-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.pc5oRgPb_NGcbUHK5OWYKQHaC7?pid=Api&P=0&h=180" alt="Expense Tracker">
+        <div class="project-info">
+          <h3>Expense Tracker</h3>
+          <p>Expense tracking app to manage income and expenses.</p>
+          <span class="tech">HTML • CSS • JavaScript</span>
+          <div class="project-buttons">
+            <a href="https://rohit-prajapati032.github.io/New-Expance-Tracker-App/#contact" target="_blank" class="btn live">Preview</a>
+            <a href="https://github.com/Rohit-Prajapati032/New-Expance-Tracker-App" target="_blank" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 10 -->
+      <div class="project-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.heGWsFSN26KY_os7Lnvm1gHaEK?pid=Api&P=0&h=180" alt="Portfolio">
+        <div class="project-info">
+          <h3>Portfolio</h3>
+          <p>Personal portfolio website showcasing skills and projects.</p>
+          <span class="tech">HTML • CSS • React.Js</span>
+          <div class="project-buttons">
+            <a href="https://subhash-portfolio-2.netlify.app/projects" target="_blank" class="btn live">Preview</a>
+            <a href="#" class="btn code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coming Soon -->
+      <div class="project-card more-projects-card">
+        <button class="more-projects">Coming Soon</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!--------------------------------------- Contact -------------------------------------->
+
+<section id="contact">
+  <div class="contact-container">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="contact-subtitle">Feel free to reach out for collaborations or just a friendly hello 👋</p>
+    
+    <form class="contact-form" action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+
+      <button type="submit" class="btn submit-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+   <!---------------------------- Footer Section----------------------- -->
+
+  <footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-left">
+      <h3>Subhash</h3>
+      <p>Frontend Developer | Software Engineer Aspirant</p>
+    </div>
+
+    <div class="footer-center">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-right">
+      <a href="#" aria-label="GitHub">🐙</a>
+      <a href="#" aria-label="LinkedIn">💼</a>
+      <a href="#" aria-label="Instagram">📸</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Subhash | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
